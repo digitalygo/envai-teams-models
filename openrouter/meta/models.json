@@ -100,5 +100,35 @@
       "input_cache_read": 4e-09,
       "input_cache_write": 1.25e-07
     }
+  },
+  {
+    "name": "Muse Spark Open",
+    "inference_provider": "openrouter",
+    "model_id": "meta/muse-spark-open",
+    "description": {
+      "en": "Meta’s open-weight model for coding agents, designed to understand large repositories and use tools reliably.",
+      "it": "Modello di Meta a pesi aperti per agenti di programmazione, progettato per comprendere repository estesi e usare gli strumenti in modo affidabile."
+    },
+    "input": [
+      "text",
+      "image",
+      "video",
+      "audio",
+      "document"
+    ],
+    "output": [
+      "text"
+    ],
+    "metadata": {
+      "family": "muse",
+      "release_date": "2026-10-15",
+      "last_updated": "2026-10-15",
+      "knowledge": null,
+      "open_weights": true
+    },
+    "routing": {
+      "only": ""
+    },
+    "pricing": {}
   }
 ]
