@@ -25,9 +25,9 @@
       "only": "tencent/fp4"
     },
     "pricing": {
-      "prompt": 4.17e-07,
-      "completion": 1.2505e-06,
-      "input_cache_read": 2.1e-08
+      "prompt": 0.417,
+      "completion": 1.2505,
+      "input_cache_read": 0.021
     }
   },
   {
@@ -56,9 +56,9 @@
       "only": "tencent/fp8"
     },
     "pricing": {
-      "prompt": 7e-08,
-      "completion": 2.81e-07,
-      "input_cache_read": 3e-09
+      "prompt": 0.07,
+      "completion": 0.281,
+      "input_cache_read": 0.003
     }
   }
 ]

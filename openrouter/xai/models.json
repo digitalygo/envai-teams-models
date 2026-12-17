@@ -26,9 +26,9 @@
       "only": "xai"
     },
     "pricing": {
-      "prompt": 2e-06,
-      "completion": 6e-06,
-      "input_cache_read": 5e-07
+      "prompt": 2,
+      "completion": 6,
+      "input_cache_read": 0.5
     }
   },
   {
@@ -58,9 +58,9 @@
       "only": "xai"
     },
     "pricing": {
-      "prompt": 1.25e-06,
-      "completion": 2.5e-06,
-      "input_cache_read": 2e-07
+      "prompt": 1.25,
+      "completion": 2.5,
+      "input_cache_read": 0.2
     }
   }
 ]

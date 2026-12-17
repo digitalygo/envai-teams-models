@@ -28,10 +28,10 @@
       "only": "google-ai-studio"
     },
     "pricing": {
-      "prompt": 1.5e-06,
-      "completion": 7.5e-06,
-      "input_cache_read": 7.5e-08,
-      "input_cache_write": 8.33333333333333e-08
+      "prompt": 1.5,
+      "completion": 7.5,
+      "input_cache_read": 0.075,
+      "input_cache_write": 0.0833333333333333
     }
   },
   {
@@ -63,10 +63,10 @@
       "only": "google-ai-studio"
     },
     "pricing": {
-      "prompt": 4e-06,
-      "completion": 2e-05,
-      "input_cache_read": 2e-07,
-      "input_cache_write": 3.75e-07
+      "prompt": 4,
+      "completion": 20,
+      "input_cache_read": 0.2,
+      "input_cache_write": 0.375
     }
   },
   {
@@ -98,10 +98,10 @@
       "only": "google-ai-studio"
     },
     "pricing": {
-      "prompt": 3e-06,
-      "completion": 1.5e-05,
-      "input_cache_read": 1.5e-07,
-      "input_cache_write": 8.33333333333333e-08
+      "prompt": 3,
+      "completion": 15,
+      "input_cache_read": 0.15,
+      "input_cache_write": 0.0833333333333333
     }
   }
 ]
