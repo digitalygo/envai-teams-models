@@ -1,0 +1,135 @@
+[
+  {
+    "name": "Luna",
+    "inference_provider": "openrouter",
+    "model_id": "openai/gpt-6-luna",
+    "description": {
+      "en": "OpenAI's fast, economical GPT-6 model for high-volume, latency-sensitive work such as chat, classification and lightweight agent tasks.",
+      "it": "Modello GPT-6 di OpenAI veloce ed economico, indicato per carichi ad alto volume sensibili alla latenza, come chat, classificazione e attività leggere con agenti."
+    },
+    "input": [
+      "text",
+      "image",
+      "document"
+    ],
+    "output": [
+      "text"
+    ],
+    "metadata": {
+      "family": "gpt",
+      "release_date": "2026-09-22",
+      "last_updated": "2026-09-22",
+      "knowledge": "2026-05-18",
+      "open_weights": false
+    },
+    "routing": {
+      "only": "openai"
+    },
+    "pricing": {
+      "prompt": 1e-07,
+      "completion": 5e-07,
+      "input_cache_read": 1e-08,
+      "input_cache_write": 1.25e-07
+    }
+  },
+  {
+    "name": "GPT-6.2 Sol",
+    "inference_provider": "openrouter",
+    "model_id": "openai/gpt-6.2-sol",
+    "description": {
+      "en": "OpenAI's upgrade to GPT-6.1 Sol, an efficient and versatile model for everyday work below the flagship tier.",
+      "it": "Evoluzione di GPT-6.1 Sol: modello OpenAI efficiente e versatile per il lavoro quotidiano, al di sotto della fascia di punta."
+    },
+    "input": [
+      "text",
+      "image",
+      "document"
+    ],
+    "output": [
+      "text"
+    ],
+    "metadata": {
+      "family": "gpt",
+      "release_date": "2026-11-17",
+      "last_updated": "2026-11-17",
+      "knowledge": "2026-06-01",
+      "open_weights": false
+    },
+    "routing": {
+      "only": "openai"
+    },
+    "pricing": {
+      "prompt": 2e-06,
+      "completion": 1e-05,
+      "input_cache_read": 1e-07,
+      "input_cache_write": 2.5e-06
+    }
+  },
+  {
+    "name": "GPT-6.3 Astra",
+    "inference_provider": "openrouter",
+    "model_id": "openai/gpt-6.3-astra",
+    "description": {
+      "en": "OpenAI's flagship GPT-6.3 model for demanding work, including agentic coding, frontend development and engineering.",
+      "it": "Modello di punta della famiglia GPT-6.3 di OpenAI, pensato per attività impegnative come programmazione con agenti, sviluppo frontend e ingegneria."
+    },
+    "input": [
+      "text",
+      "image",
+      "audio",
+      "document"
+    ],
+    "output": [
+      "text"
+    ],
+    "metadata": {
+      "family": "gpt",
+      "release_date": "2026-12-11",
+      "last_updated": "2026-12-11",
+      "knowledge": "2026-05-18",
+      "open_weights": false
+    },
+    "routing": {
+      "only": "openai"
+    },
+    "pricing": {
+      "prompt": 8e-06,
+      "completion": 4e-05,
+      "input_cache_read": 4e-07,
+      "input_cache_write": 1e-05
+    }
+  },
+  {
+    "name": "GPT-6.1 Terra",
+    "inference_provider": "openrouter",
+    "model_id": "openai/gpt-6.1-terra",
+    "description": {
+      "en": "OpenAI's mid-tier GPT-6.1 model for everyday agent tasks, coding and writing, with strong screenshot understanding.",
+      "it": "Modello GPT-6.1 di fascia intermedia per attività quotidiane con agenti, programmazione e scrittura, particolarmente efficace nell'interpretazione degli screenshot."
+    },
+    "input": [
+      "text",
+      "image",
+      "document"
+    ],
+    "output": [
+      "text"
+    ],
+    "metadata": {
+      "family": "gpt",
+      "release_date": "2026-10-26",
+      "last_updated": "2026-10-26",
+      "knowledge": "2026-06-01",
+      "open_weights": false
+    },
+    "routing": {
+      "only": "openai"
+    },
+    "pricing": {
+      "prompt": 1e-06,
+      "completion": 5e-06,
+      "input_cache_read": 5e-08,
+      "input_cache_write": 1.25e-06
+    }
+  }
+]

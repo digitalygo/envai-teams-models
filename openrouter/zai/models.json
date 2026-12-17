@@ -1,0 +1,64 @@
+[
+  {
+    "name": "GLM-5.3",
+    "inference_provider": "openrouter",
+    "model_id": "z-ai/glm-5.3",
+    "description": {
+      "en": "A large-scale Z.ai reasoning model for complex software engineering and long-running agent tasks. It accepts and returns text.",
+      "it": "Modello di ragionamento di grandi dimensioni di Z.ai per lo sviluppo software complesso e le attività prolungate con agenti. Accetta e restituisce testo."
+    },
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ],
+    "metadata": {
+      "family": "glm",
+      "release_date": "2026-08-14",
+      "last_updated": "2026-08-14",
+      "knowledge": "2025-01-01",
+      "open_weights": false
+    },
+    "routing": {
+      "only": "z-ai/fp8"
+    },
+    "pricing": {
+      "prompt": 1.4e-06,
+      "completion": 4.4e-06,
+      "input_cache_read": 2.6e-07
+    }
+  },
+  {
+    "name": "GLM-5.3 Flash",
+    "inference_provider": "openrouter",
+    "model_id": "z-ai/glm-5.3-flash",
+    "description": {
+      "en": "Z.ai's native multimodal model for efficient coding and extended agent tasks, using hybrid sparse and linear attention.",
+      "it": "Modello multimodale nativo di Z.ai per la programmazione efficiente e le attività prolungate con agenti. Combina attenzione sparsa e lineare."
+    },
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "text"
+    ],
+    "metadata": {
+      "family": "glm",
+      "release_date": "2026-08-26",
+      "last_updated": "2026-08-26",
+      "knowledge": null,
+      "open_weights": true
+    },
+    "routing": {
+      "only": "z-ai/fp8"
+    },
+    "pricing": {
+      "prompt": 1.5e-07,
+      "completion": 5e-07,
+      "input_cache_read": 3e-08
+    }
+  }
+]

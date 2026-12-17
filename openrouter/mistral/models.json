@@ -1,0 +1,95 @@
+[
+  {
+    "name": "Mistral Small 4",
+    "inference_provider": "openrouter",
+    "model_id": "mistralai/mistral-small-2603",
+    "description": {
+      "en": "The next Mistral Small release combines reasoning, multimodal understanding and coding in a single model.",
+      "it": "Nuova versione della famiglia Mistral Small: unisce ragionamento, comprensione multimodale e programmazione in un solo modello."
+    },
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ],
+    "metadata": {
+      "family": "mistral",
+      "release_date": "2026-03-16",
+      "last_updated": "2026-03-16",
+      "knowledge": "2025-06-01",
+      "open_weights": true
+    },
+    "routing": {
+      "only": "mistral/zdr"
+    },
+    "pricing": {
+      "prompt": 1.5e-07,
+      "completion": 6e-07,
+      "input_cache_read": 1.5e-08
+    }
+  },
+  {
+    "name": "Mistral Medium 3.5",
+    "inference_provider": "openrouter",
+    "model_id": "mistralai/mistral-medium-3-5",
+    "description": {
+      "en": "Mistral AI's dense 128B instruction-following model for agent workflows, coding and complex tasks. It accepts text and images and produces text.",
+      "it": "Modello denso da 128 miliardi di parametri di Mistral AI per seguire istruzioni, programmare e svolgere compiti complessi con agenti. Accetta testo e immagini e restituisce testo."
+    },
+    "input": [
+      "text",
+      "image",
+      "pdf"
+    ],
+    "output": [
+      "text"
+    ],
+    "metadata": {
+      "family": "mistral",
+      "release_date": "2026-04-30",
+      "last_updated": "2026-04-30",
+      "knowledge": "2024-11-01",
+      "open_weights": false
+    },
+    "routing": {
+      "only": "mistral/zdr"
+    },
+    "pricing": {
+      "prompt": 1.5e-06,
+      "completion": 7.5e-06
+    }
+  },
+  {
+    "name": "Mistral Large 4",
+    "inference_provider": "openrouter",
+    "model_id": "mistralai/mistral-large-4-0",
+    "description": {
+      "en": "Mistral AI's advanced multimodal model for reasoning, coding and agent workflows, with text and image input.",
+      "it": "Modello multimodale avanzato di Mistral AI per ragionamento, programmazione e flussi ad agenti. Accetta testo e immagini."
+    },
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ],
+    "metadata": {
+      "family": "mistral",
+      "release_date": "2026-10-29",
+      "last_updated": "2026-10-29",
+      "knowledge": null,
+      "open_weights": true
+    },
+    "routing": {
+      "only": "mistral/zdr"
+    },
+    "pricing": {
+      "prompt": 7e-07,
+      "completion": 2.1e-06,
+      "input_cache_read": 7e-08
+    }
+  }
+]

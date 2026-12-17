@@ -1,0 +1,66 @@
+[
+  {
+    "name": "MiniMax M4",
+    "inference_provider": "openrouter",
+    "model_id": "minimax/minimax-m4",
+    "description": {
+      "en": "MiniMax's flagship open-weight multimodal reasoning model for demanding agent workflows and complex software engineering.",
+      "it": "Modello multimodale di punta di MiniMax, a pesi aperti, per il ragionamento, i flussi ad agenti impegnativi e lo sviluppo software complesso."
+    },
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "text"
+    ],
+    "metadata": {
+      "family": "minimax",
+      "release_date": "2026-12-03",
+      "last_updated": "2026-12-03",
+      "knowledge": null,
+      "open_weights": false
+    },
+    "routing": {
+      "only": "minimax"
+    },
+    "pricing": {
+      "prompt": 8e-07,
+      "completion": 3.1e-06,
+      "input_cache_read": 5e-08
+    }
+  },
+  {
+    "name": "MiniMax M3.1 Flash",
+    "inference_provider": "openrouter",
+    "model_id": "minimax/minimax-m3.1-flash",
+    "description": {
+      "en": "A multimodal MiniMax model that improves on M3, particularly in complex agent tasks, coding and cybersecurity evaluations.",
+      "it": "Modello multimodale di MiniMax che migliora rispetto a M3, soprattutto nei compiti complessi con agenti, nella programmazione e nelle valutazioni di sicurezza informatica."
+    },
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "text"
+    ],
+    "metadata": {
+      "family": "minimax",
+      "release_date": "2026-10-19",
+      "last_updated": "2026-10-19",
+      "knowledge": null,
+      "open_weights": true
+    },
+    "routing": {
+      "only": "minimax"
+    },
+    "pricing": {
+      "prompt": 7.5e-08,
+      "completion": 3e-07,
+      "input_cache_read": 7.5e-09
+    }
+  }
+]

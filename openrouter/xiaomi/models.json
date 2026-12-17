@@ -1,0 +1,68 @@
+[
+  {
+    "name": "MiMo-V2.6-Flash",
+    "inference_provider": "openrouter",
+    "model_id": "xiaomi/mimo-v2.6-flash",
+    "description": {
+      "en": "Xiaomi's open mixture-of-experts model with 309 billion parameters in total and 15 billion active per token, using hybrid attention.",
+      "it": "Modello aperto di Xiaomi con architettura a miscela di esperti e attenzione ibrida: 309 miliardi di parametri totali, di cui 15 miliardi attivi per token."
+    },
+    "input": [
+      "text",
+      "image",
+      "audio",
+      "video"
+    ],
+    "output": [
+      "text"
+    ],
+    "metadata": {
+      "family": "mimo",
+      "release_date": "2026-09-21",
+      "last_updated": "2026-09-22",
+      "knowledge": "2024-12",
+      "open_weights": true
+    },
+    "routing": {
+      "only": "xiaomi/fp8"
+    },
+    "pricing": {
+      "prompt": 1.4e-07,
+      "completion": 2.8e-07,
+      "input_cache_read": 2.8e-09
+    }
+  },
+  {
+    "name": "MiMo-V2.6-Pro",
+    "inference_provider": "openrouter",
+    "model_id": "xiaomi/mimo-v2.6-pro",
+    "description": {
+      "en": "Xiaomi's flagship foundation model, built at a scale of over one trillion parameters for demanding tasks.",
+      "it": "Modello di base di punta di Xiaomi, con oltre mille miliardi di parametri, progettato per i compiti più impegnativi."
+    },
+    "input": [
+      "text",
+      "image",
+      "audio",
+      "video"
+    ],
+    "output": [
+      "text"
+    ],
+    "metadata": {
+      "family": "mimo",
+      "release_date": "2026-09-21",
+      "last_updated": "2026-09-22",
+      "knowledge": "2024-12",
+      "open_weights": true
+    },
+    "routing": {
+      "only": "xiaomi/fp8"
+    },
+    "pricing": {
+      "prompt": 4.35e-07,
+      "completion": 8.7e-07,
+      "input_cache_read": 3.6e-09
+    }
+  }
+]

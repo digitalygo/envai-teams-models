@@ -1,0 +1,138 @@
+[
+  {
+    "name": "Claude Sonnet 5.5",
+    "inference_provider": "openrouter",
+    "model_id": "anthropic/claude-sonnet-5.5",
+    "description": {
+      "en": "Anthropic's successor to Claude Sonnet 5 for well-defined everyday tasks, including implementing features and fixing bugs.",
+      "it": "Successore di Claude Sonnet 5 per attività quotidiane ben definite, come sviluppare funzionalità e correggere bug."
+    },
+    "input": [
+      "text",
+      "image",
+      "document"
+    ],
+    "output": [
+      "text"
+    ],
+    "metadata": {
+      "family": "claude",
+      "release_date": "2026-09-28",
+      "last_updated": "2026-09-28",
+      "knowledge": "2026-06",
+      "open_weights": false
+    },
+    "routing": {
+      "only": "anthropic"
+    },
+    "pricing": {
+      "prompt": 2e-06,
+      "completion": 1e-05,
+      "input_cache_read": 1e-07,
+      "input_cache_write": 2.5e-06,
+      "input_cache_write_1h": 4e-06
+    }
+  },
+  {
+    "name": "Claude Opus 5.5",
+    "inference_provider": "openrouter",
+    "model_id": "anthropic/claude-opus-5.5",
+    "description": {
+      "en": "Anthropic's flagship successor to Claude Opus 5 for demanding reasoning, coding and extended agent tasks, including multistep changes in large codebases.",
+      "it": "Successore di punta di Claude Opus 5 per ragionamento, programmazione e attività prolungate con agenti, come apportare modifiche in più fasi a basi di codice estese."
+    },
+    "input": [
+      "text",
+      "image",
+      "document"
+    ],
+    "output": [
+      "text"
+    ],
+    "metadata": {
+      "family": "claude",
+      "release_date": "2026-09-22",
+      "last_updated": "2026-09-22",
+      "knowledge": "2026-06",
+      "open_weights": false
+    },
+    "routing": {
+      "only": "anthropic"
+    },
+    "pricing": {
+      "prompt": 4e-06,
+      "completion": 2e-05,
+      "input_cache_read": 2e-07,
+      "input_cache_write": 5e-06,
+      "input_cache_write_1h": 8e-06
+    }
+  },
+  {
+    "name": "Claude Fable 5.2",
+    "inference_provider": "openrouter",
+    "model_id": "anthropic/claude-fable-5.2",
+    "description": {
+      "en": "Anthropic's model for demanding technical work, with improvements over Fable 5.1 in coding, reasoning and vision.",
+      "it": "Modello Anthropic pensato per i compiti tecnici più complessi, con miglioramenti rispetto a Fable 5.1 nella programmazione, nel ragionamento e nell'analisi di immagini."
+    },
+    "input": [
+      "text",
+      "image",
+      "document"
+    ],
+    "output": [
+      "text"
+    ],
+    "metadata": {
+      "family": "claude",
+      "release_date": "2026-11-09",
+      "last_updated": "2026-11-09",
+      "knowledge": "2026-06",
+      "open_weights": false
+    },
+    "routing": {
+      "only": "anthropic"
+    },
+    "pricing": {
+      "prompt": 8e-06,
+      "completion": 4e-05,
+      "input_cache_read": 2e-07,
+      "input_cache_write": 1e-05,
+      "input_cache_write_1h": 1.6e-05
+    }
+  },
+  {
+    "name": "Claude Haiku 5.5",
+    "inference_provider": "openrouter",
+    "model_id": "anthropic/claude-haiku-5.5",
+    "description": {
+      "en": "Anthropic's fast, compact successor to Claude Haiku 4.5, designed for high-volume tasks such as summarization, subagents and browser use.",
+      "it": "Successore compatto e veloce di Claude Haiku 4.5, pensato per attività ad alto volume come la sintesi, il lavoro dei sottoagenti e l'uso del browser."
+    },
+    "input": [
+      "text",
+      "image",
+      "document"
+    ],
+    "output": [
+      "text"
+    ],
+    "metadata": {
+      "family": "claude",
+      "release_date": "2026-10-07",
+      "last_updated": "2026-10-07",
+      "knowledge": "2026-06",
+      "open_weights": false
+    },
+    "routing": {
+      "only": "anthropic"
+    },
+    "pricing": {
+      "prompt": 1e-07,
+      "completion": 5e-07,
+      "input_cache_read": 1e-08,
+      "input_cache_write": 1.25e-07,
+      "input_cache_write_1h": 2e-07
+    }
+  }
+]

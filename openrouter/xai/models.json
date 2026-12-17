@@ -1,0 +1,66 @@
+[
+  {
+    "name": "Grok 4.7",
+    "inference_provider": "openrouter",
+    "model_id": "x-ai/grok-4.7",
+    "description": {
+      "en": "The successor to Grok 4.6 for coding, agent tasks and knowledge work, including extended software engineering and checking its own work.",
+      "it": "Successore di Grok 4.6 per programmazione, flussi ad agenti e attività di analisi. È pensato anche per lavori software prolungati e per verificare i propri risultati."
+    },
+    "input": [
+      "text",
+      "image",
+      "document"
+    ],
+    "output": [
+      "text"
+    ],
+    "metadata": {
+      "family": "grok",
+      "release_date": "2026-09-21",
+      "last_updated": "2026-10-06",
+      "knowledge": "2026-05",
+      "open_weights": false
+    },
+    "routing": {
+      "only": "xai"
+    },
+    "pricing": {
+      "prompt": 2e-06,
+      "completion": 6e-06,
+      "input_cache_read": 5e-07
+    }
+  },
+  {
+    "name": "Grok 4.3",
+    "inference_provider": "openrouter",
+    "model_id": "x-ai/grok-4.3",
+    "description": {
+      "en": "A reasoning model for agent workflows, instruction following and tasks requiring factual accuracy. It accepts text and images and returns text.",
+      "it": "Modello di ragionamento per flussi ad agenti, esecuzione di istruzioni e attività che richiedono accuratezza fattuale. Accetta testo e immagini e restituisce testo."
+    },
+    "input": [
+      "text",
+      "image",
+      "document"
+    ],
+    "output": [
+      "text"
+    ],
+    "metadata": {
+      "family": "grok",
+      "release_date": "2026-04-30",
+      "last_updated": "2026-10-06",
+      "knowledge": null,
+      "open_weights": false
+    },
+    "routing": {
+      "only": "xai"
+    },
+    "pricing": {
+      "prompt": 1.25e-06,
+      "completion": 2.5e-06,
+      "input_cache_read": 2e-07
+    }
+  }
+]

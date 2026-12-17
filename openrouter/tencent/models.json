@@ -1,0 +1,64 @@
+[
+  {
+    "name": "Hy4",
+    "inference_provider": "openrouter",
+    "model_id": "tencent/hy4",
+    "description": {
+      "en": "Tencent's official Hy4 release improves on Hy4 Preview, especially in agent capabilities and long-running productivity tasks.",
+      "it": "Versione ufficiale di Hy4 di Tencent. Migliora rispetto a Hy4 Preview, soprattutto nelle capacità degli agenti e nei compiti di produttività prolungati."
+    },
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ],
+    "metadata": {
+      "family": "hy",
+      "release_date": "2026-11-03",
+      "last_updated": "2026-11-03",
+      "knowledge": null,
+      "open_weights": false
+    },
+    "routing": {
+      "only": "tencent/fp4"
+    },
+    "pricing": {
+      "prompt": 4.17e-07,
+      "completion": 1.2505e-06,
+      "input_cache_read": 2.1e-08
+    }
+  },
+  {
+    "name": "Hy4 Flash",
+    "inference_provider": "openrouter",
+    "model_id": "tencent/hy4-flash",
+    "description": {
+      "en": "A lower-cost, lower-latency Hy4 variant from Tencent for coding assistance and agent tasks.",
+      "it": "Variante di Hy4 di Tencent, con costi e latenza più contenuti, per l'assistenza alla programmazione e i compiti con agenti."
+    },
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ],
+    "metadata": {
+      "family": "hy",
+      "release_date": "2026-11-16",
+      "last_updated": "2026-11-16",
+      "knowledge": null,
+      "open_weights": true
+    },
+    "routing": {
+      "only": "tencent/fp8"
+    },
+    "pricing": {
+      "prompt": 7e-08,
+      "completion": 2.81e-07,
+      "input_cache_read": 3e-09
+    }
+  }
+]

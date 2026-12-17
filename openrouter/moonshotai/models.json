@@ -1,0 +1,34 @@
+[
+  {
+    "name": "Kimi K3.1 Pro",
+    "inference_provider": "openrouter",
+    "model_id": "moonshotai/kimi-k3.1-pro",
+    "description": {
+      "en": "Moonshot AI's flagship open-weight multimodal reasoning model, following Kimi K3 and designed for extended coding tasks.",
+      "it": "Modello multimodale di punta di Moonshot AI, a pesi aperti. Succede a Kimi K3 ed è pensato per il ragionamento e le attività di programmazione prolungate."
+    },
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "text"
+    ],
+    "metadata": {
+      "family": "kimi",
+      "release_date": "2026-10-24",
+      "last_updated": "2026-10-24",
+      "knowledge": null,
+      "open_weights": true
+    },
+    "routing": {
+      "only": "moonshotai/mxfp4"
+    },
+    "pricing": {
+      "prompt": 2e-06,
+      "completion": 1e-05,
+      "input_cache_read": 2e-07
+    }
+  }
+]

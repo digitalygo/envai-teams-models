@@ -1,0 +1,166 @@
+[
+  {
+    "name": "Qwen3.8 Flash",
+    "inference_provider": "openrouter",
+    "model_id": "qwen/qwen3.8-flash",
+    "description": {
+      "en": "Alibaba's multimodal reasoning model for coding, agent workflows, visual and document understanding, and analysis of charts and long videos.",
+      "it": "Modello multimodale di Alibaba per ragionamento, programmazione e flussi ad agenti. Analizza immagini, documenti, grafici e video lunghi."
+    },
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "text"
+    ],
+    "metadata": {
+      "family": "qwen",
+      "release_date": "2026-08-26",
+      "last_updated": "2026-08-26",
+      "knowledge": null,
+      "open_weights": false
+    },
+    "routing": {
+      "only": "alibaba"
+    },
+    "pricing": {
+      "prompt": 1.5e-07,
+      "completion": 4.7e-07,
+      "input_cache_read": 1.6e-08,
+      "input_cache_write": 2e-07
+    }
+  },
+  {
+    "name": "Qwen3.8 Omni Flash",
+    "inference_provider": "openrouter",
+    "model_id": "qwen/qwen3.8-omni-flash",
+    "description": {
+      "en": "Alibaba's omni-modal reasoning model for agent workflows with native audio and video understanding, including analysis and summarization.",
+      "it": "Modello multimodale di Alibaba con comprensione nativa di audio e video, pensato per flussi ad agenti, analisi e sintesi."
+    },
+    "input": [
+      "text",
+      "image",
+      "audio",
+      "video"
+    ],
+    "output": [
+      "text"
+    ],
+    "metadata": {
+      "family": "qwen",
+      "release_date": "2026-09-17",
+      "last_updated": "2026-09-17",
+      "knowledge": null,
+      "open_weights": false
+    },
+    "routing": {
+      "only": "alibaba"
+    },
+    "pricing": {
+      "prompt": 1.5e-07,
+      "completion": 4.7e-07,
+      "input_cache_read": 1.6e-08
+    }
+  },
+  {
+    "name": "Qwen3.7 Plus",
+    "inference_provider": "openrouter",
+    "model_id": "qwen/qwen3.7-plus",
+    "description": {
+      "en": "A cost-efficient model in Alibaba's Qwen3.7 family. It accepts text and images and produces text.",
+      "it": "Modello della famiglia Qwen3.7 di Alibaba orientato al contenimento dei costi. Accetta testo e immagini e restituisce testo."
+    },
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ],
+    "metadata": {
+      "family": "qwen",
+      "release_date": "2026-06-03",
+      "last_updated": "2026-06-03",
+      "knowledge": "2025-04-01",
+      "open_weights": false
+    },
+    "routing": {
+      "only": "alibaba"
+    },
+    "pricing": {
+      "prompt": 4e-07,
+      "completion": 1.6e-06,
+      "input_cache_read": 8e-08,
+      "input_cache_write": 5e-07
+    }
+  },
+  {
+    "name": "Qwen4 Max",
+    "inference_provider": "openrouter",
+    "model_id": "qwen/qwen4-max",
+    "description": {
+      "en": "Alibaba's flagship Qwen4 model. It accepts text, images and video, produces text, and enables reasoning by default.",
+      "it": "Modello di punta della famiglia Qwen4 di Alibaba. Accetta testo, immagini e video, restituisce testo e usa il ragionamento per impostazione predefinita."
+    },
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "text"
+    ],
+    "metadata": {
+      "family": "qwen",
+      "release_date": "2026-11-16",
+      "last_updated": "2026-11-16",
+      "knowledge": null,
+      "open_weights": false
+    },
+    "routing": {
+      "only": "alibaba"
+    },
+    "pricing": {
+      "prompt": 1.425e-06,
+      "completion": 4.275e-06,
+      "input_cache_read": 7.125e-08,
+      "input_cache_write": 1.78125e-06
+    }
+  },
+  {
+    "name": "Qwen4-35B-A3B",
+    "inference_provider": "openrouter",
+    "model_id": "qwen/qwen4-35b-a3b",
+    "description": {
+      "en": "Open-weight multimodal Qwen4 model based on the Qwen4 Max architecture, suited to coding, tool-using agents and long-running knowledge work.",
+      "it": "Modello multimodale a pesi aperti basato sull'architettura di Qwen4 Max, adatto alla programmazione, agli agenti che usano strumenti e ai compiti di analisi prolungati."
+    },
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "text"
+    ],
+    "metadata": {
+      "family": "qwen",
+      "release_date": "2026-12-04",
+      "last_updated": "2026-12-04",
+      "knowledge": null,
+      "open_weights": true
+    },
+    "routing": {
+      "only": "alibaba"
+    },
+    "pricing": {
+      "prompt": 6e-08,
+      "completion": 3.6e-07,
+      "input_cache_read": 3e-09,
+      "input_cache_write": 7.5e-08
+    }
+  }
+]

@@ -1,0 +1,107 @@
+[
+  {
+    "name": "Gemini 4 Hydrogen",
+    "inference_provider": "openrouter",
+    "model_id": "google/gemini-4-hydrogen",
+    "description": {
+      "en": "Google's high-efficiency Gemini 4 model for high-throughput agent workflows, coding and routing between models.",
+      "it": "Modello Gemini 4 di Google orientato all'efficienza, per flussi ad agenti ad alto volume, programmazione e instradamento tra modelli."
+    },
+    "input": [
+      "text",
+      "image",
+      "video",
+      "audio",
+      "document"
+    ],
+    "output": [
+      "text"
+    ],
+    "metadata": {
+      "family": "gemini",
+      "release_date": "2026-11-12",
+      "last_updated": "2026-11-12",
+      "knowledge": null,
+      "open_weights": false
+    },
+    "routing": {
+      "only": "google-ai-studio"
+    },
+    "pricing": {
+      "prompt": 1.5e-06,
+      "completion": 7.5e-06,
+      "input_cache_read": 7.5e-08,
+      "input_cache_write": 8.33333333333333e-08
+    }
+  },
+  {
+    "name": "Gemini 4 Carbon",
+    "inference_provider": "openrouter",
+    "model_id": "google/gemini-4-carbon",
+    "description": {
+      "en": "Google's advanced Gemini 4 model for coding, agent workflows and complex reasoning. It accepts text, images, audio, video and files.",
+      "it": "Modello avanzato della famiglia Gemini 4 di Google per programmazione, flussi ad agenti e ragionamento complesso. Accetta testo, immagini, audio, video e file."
+    },
+    "input": [
+      "text",
+      "image",
+      "video",
+      "audio",
+      "document"
+    ],
+    "output": [
+      "text"
+    ],
+    "metadata": {
+      "family": "gemini",
+      "release_date": "2026-11-10",
+      "last_updated": "2026-11-10",
+      "knowledge": null,
+      "open_weights": false
+    },
+    "routing": {
+      "only": "google-ai-studio"
+    },
+    "pricing": {
+      "prompt": 4e-06,
+      "completion": 2e-05,
+      "input_cache_read": 2e-07,
+      "input_cache_write": 3.75e-07
+    }
+  },
+  {
+    "name": "Gemini 4 Neon",
+    "inference_provider": "openrouter",
+    "model_id": "google/gemini-4-neon",
+    "description": {
+      "en": "A fast, mid-priced Gemini 4 model from Google for coding and agent workflows, including work in repositories and terminals.",
+      "it": "Modello Gemini 4 veloce e di fascia media, adatto alla programmazione e ai flussi ad agenti, anche in repository e terminale."
+    },
+    "input": [
+      "text",
+      "image",
+      "video",
+      "audio",
+      "document"
+    ],
+    "output": [
+      "text"
+    ],
+    "metadata": {
+      "family": "gemini",
+      "release_date": "2026-11-18",
+      "last_updated": "2026-11-18",
+      "knowledge": null,
+      "open_weights": false
+    },
+    "routing": {
+      "only": "google-ai-studio"
+    },
+    "pricing": {
+      "prompt": 3e-06,
+      "completion": 1.5e-05,
+      "input_cache_read": 1.5e-07,
+      "input_cache_write": 8.33333333333333e-08
+    }
+  }
+]
