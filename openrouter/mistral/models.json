@@ -91,5 +91,67 @@
       "completion": 2.1,
       "input_cache_read": 0.07
     }
+  },
+  {
+    "name": "Mistral 5 Flash",
+    "inference_provider": "openrouter",
+    "model_id": "mistralai/mistral-5-flash",
+    "description": {
+      "en": "An open-weight multimodal Mistral 5 model designed for reasoning, coding and agent workflows with long context.",
+      "it": "Modello multimodale a pesi aperti della famiglia Mistral 5, progettato per ragionamento, programmazione e flussi con agenti che richiedono un contesto ampio."
+    },
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ],
+    "metadata": {
+      "family": "mistral",
+      "release_date": "2026-12-17",
+      "last_updated": "2026-12-17",
+      "knowledge": null,
+      "open_weights": true
+    },
+    "routing": {
+      "only": "mistral/zdr"
+    },
+    "pricing": {
+      "prompt": 0.21,
+      "completion": 0.6,
+      "input_cache_read": 0.025
+    }
+  },
+  {
+    "name": "Mistral 5 Nano",
+    "inference_provider": "openrouter",
+    "model_id": "mistralai/mistral-5-nano",
+    "description": {
+      "en": "An efficient open-weight multimodal Mistral 5 model for high-volume coding, reasoning and agent tasks where latency and cost matter.",
+      "it": "Modello multimodale a pesi aperti della famiglia Mistral 5, orientato alla programmazione, al ragionamento e ai flussi con agenti ad alto volume sensibili a latenza e costo."
+    },
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ],
+    "metadata": {
+      "family": "mistral",
+      "release_date": "2026-12-17",
+      "last_updated": "2026-12-17",
+      "knowledge": null,
+      "open_weights": true
+    },
+    "routing": {
+      "only": "mistral/zdr"
+    },
+    "pricing": {
+      "prompt": 0.105,
+      "completion": 0.3,
+      "input_cache_read": 0.0125
+    }
   }
 ]

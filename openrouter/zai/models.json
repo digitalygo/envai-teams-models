@@ -60,5 +60,37 @@
       "completion": 0.5,
       "input_cache_read": 0.03
     }
+  },
+  {
+    "name": "GLM-5.4",
+    "inference_provider": "openrouter",
+    "model_id": "z-ai/glm-5.4",
+    "description": {
+      "en": "Z.ai's flagship Loop Transformer with native vision, built for multimodal reasoning and general-purpose coding.",
+      "it": "Modello di punta di Z.ai con architettura Loop Transformer e capacità visive native, pensato per il ragionamento multimodale e la programmazione."
+    },
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "text"
+    ],
+    "metadata": {
+      "family": "glm",
+      "release_date": "2026-12-02",
+      "last_updated": "2026-12-02",
+      "knowledge": null,
+      "open_weights": null
+    },
+    "routing": {
+      "only": "z-ai/fp8"
+    },
+    "pricing": {
+      "prompt": 1.4,
+      "completion": 4.4,
+      "input_cache_read": 0.26
+    }
   }
 ]
