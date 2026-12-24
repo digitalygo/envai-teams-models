@@ -54,9 +54,9 @@
       "only": "deepseek"
     },
     "pricing": {
-      "prompt": 0.3,
-      "completion": 1.2,
-      "input_cache_read": 0.006
+      "prompt": 0.15,
+      "completion": 0.6,
+      "input_cache_read": 0.003
     }
   }
 ]
