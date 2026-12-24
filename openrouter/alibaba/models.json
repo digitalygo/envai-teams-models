@@ -124,10 +124,10 @@
       "only": "alibaba"
     },
     "pricing": {
-      "prompt": 1.425,
-      "completion": 4.275,
-      "input_cache_read": 0.07125,
-      "input_cache_write": 1.78125
+      "prompt": 1.5,
+      "completion": 4.5,
+      "input_cache_read": 0.075,
+      "input_cache_write": 1.875
     }
   },
   {

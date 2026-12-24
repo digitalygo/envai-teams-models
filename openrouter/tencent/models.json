@@ -25,9 +25,9 @@
       "only": "tencent/fp4"
     },
     "pricing": {
-      "prompt": 0.417,
-      "completion": 1.2505,
-      "input_cache_read": 0.021
+      "prompt": 0.834,
+      "completion": 2.501,
+      "input_cache_read": 0.042
     }
   },
   {
