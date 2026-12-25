@@ -103,5 +103,38 @@
       "input_cache_read": 0.15,
       "input_cache_write": 0.0833333333333333
     }
+  },
+  {
+    "name": "Gemini Helium",
+    "inference_provider": "openrouter",
+    "model_id": "google/gemini-helium",
+    "description": {
+      "en": "Google's successor to Gemini Hydrogen. It accepts text, images, audio, PDFs and video, generates text and supports reasoning, function calling, JSON Schema outputs and Google Search.",
+      "it": "Successore di Gemini Hydrogen di Google. Accetta testo, immagini, audio, PDF e video, restituisce testo e supporta ragionamento, chiamate a funzioni, output con JSON Schema e Google Search."
+    },
+    "input": [
+      "text",
+      "image",
+      "video",
+      "audio",
+      "document"
+    ],
+    "output": [
+      "text"
+    ],
+    "metadata": {
+      "family": "gemini",
+      "release_date": "2026-12-18",
+      "knowledge": null,
+      "open_weights": false
+    },
+    "routing": {
+      "only": "google-ai-studio"
+    },
+    "pricing": {
+      "prompt": 1.5,
+      "completion": 7.5,
+      "input_cache_read": 0.075
+    }
   }
 ]
