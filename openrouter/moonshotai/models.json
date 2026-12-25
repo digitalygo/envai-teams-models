@@ -30,5 +30,35 @@
       "completion": 10,
       "input_cache_read": 0.2
     }
+  },
+  {
+    "name": "Kimi K3.2 Flash",
+    "inference_provider": "openrouter",
+    "model_id": "moonshotai/kimi-k3.2-flash",
+    "description": {
+      "en": "Moonshot AI's fast, cost-efficient multimodal reasoning model and the first Flash tier in the Kimi family, suited to high-volume and latency-sensitive coding and agent workflows.",
+      "it": "Modello multimodale di ragionamento di Moonshot AI, veloce ed economico: è la prima fascia Flash della famiglia Kimi ed è pensato per attività di programmazione e flussi con agenti ad alto volume e sensibili alla latenza."
+    },
+    "input": [
+      "text",
+      "image",
+      "video"
+    ],
+    "output": [
+      "text"
+    ],
+    "metadata": {
+      "family": "kimi",
+      "knowledge": null,
+      "open_weights": false
+    },
+    "routing": {
+      "only": "moonshotai"
+    },
+    "pricing": {
+      "prompt": 0.3,
+      "completion": 1.2,
+      "input_cache_read": 0.006
+    }
   }
 ]

@@ -60,5 +60,35 @@
       "completion": 0.287,
       "input_cache_read": 0.0041
     }
+  },
+  {
+    "name": "Hy4.1 Flash",
+    "inference_provider": "openrouter",
+    "model_id": "tencent/hy4.1-flash",
+    "description": {
+      "en": "Tencent's open-weight multimodal reasoning model that improves over Hy4 Flash, with 12B active parameters, roughly a quarter of the flagship Hy4, and optional reasoning.",
+      "it": "Modello multimodale di ragionamento a pesi aperti di Tencent, evoluzione di Hy4 Flash: 12 miliardi di parametri attivi, circa un quarto del modello di punta Hy4, con ragionamento attivabile o disattivabile."
+    },
+    "input": [
+      "text",
+      "image"
+    ],
+    "output": [
+      "text"
+    ],
+    "metadata": {
+      "family": "hy",
+      "release_date": "2026-12-24",
+      "knowledge": null,
+      "open_weights": true
+    },
+    "routing": {
+      "only": "tencent/fp8"
+    },
+    "pricing": {
+      "prompt": 0.07,
+      "completion": 0.281,
+      "input_cache_read": 0.003
+    }
   }
 ]
