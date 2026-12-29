@@ -130,9 +130,9 @@
       "only": ""
     },
     "pricing": {
-      "prompt": 1.25,
-      "completion": 4.25,
-      "input_cache_read": 0.15
+      "prompt": 1.5625,
+      "completion": 5.3125,
+      "input_cache_read": 0.1875
     }
   },
   {
