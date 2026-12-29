@@ -1,0 +1,31 @@
+[
+  {
+    "name": "INTELLECT-4",
+    "inference_provider": "openrouter",
+    "model_id": "prime-intellect/intellect-4",
+    "description": {
+      "en": "Prime Intellect’s open-weight text reasoning model for long-running tasks. It has a one-million-token context window, with 13 billion active parameters out of 284 billion.",
+      "it": "Modello di ragionamento testuale a pesi aperti di Prime Intellect, pensato per attività prolungate. Ha una finestra di contesto da un milione di token e 13 miliardi di parametri attivi su 284 miliardi."
+    },
+    "input": [
+      "text"
+    ],
+    "output": [
+      "text"
+    ],
+    "metadata": {
+      "family": "intellect",
+      "release_date": "2026-12-18",
+      "knowledge": null,
+      "open_weights": true
+    },
+    "routing": {
+      "only": "primeintellect/mxfp8"
+    },
+    "pricing": {
+      "prompt": 0.1,
+      "completion": 0.4,
+      "input_cache_read": 0.01
+    }
+  }
+]
