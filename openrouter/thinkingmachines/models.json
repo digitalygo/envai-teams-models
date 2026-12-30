@@ -27,7 +27,7 @@
     "pricing": {
       "prompt": 0.15,
       "completion": 0.6,
-      "input_cache_read": 0.045
+      "input_cache_read": 0.03
     }
   },
   {
